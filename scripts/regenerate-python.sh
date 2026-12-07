@@ -95,13 +95,13 @@ done < "$scratch/layout"
 (("${#selected_outputs[@]}" > 0))
 "$cli" translate-batch \
     --package-prefix io.github.kotlinmania.fastapi \
-    --source-root "$source_root"
-    --external-root "starlette:io.github.kotlinmania.starlette=$root/../kmpy-starlette/tmp/starlette-1.10.0/starlette"
-    --external-root "anyio:io.github.kotlinmania.anyio=$root/../kmpy-anyio/tmp/anyio-4.16.0/src/anyio"
-    --external-root "pydantic:io.github.kotlinmania.pydantic=$root/../kmpy-pydantic/tmp/pydantic-2.14.4/pydantic"
-    --external-root "typing_extensions:io.github.kotlinmania.typingextensions=$root/../kmpy-typing-extensions/tmp/typing_extensions-4.16.0/src"
-    --external-root "typing_inspection:io.github.kotlinmania.typinginspection=$root/../kmpy-typing-inspection/tmp/typing_inspection-0.4.5/src/typing_inspection"
-    --external-root "annotated_doc:io.github.kotlinmania.annotateddoc=$root/../kmpy-annotated-doc/tmp/annotated_doc-0.0.7/src/annotated_doc"
+    --source-root "$source_root" \
+    --external-root "starlette:io.github.kotlinmania.starlette=$root/../kmpy-starlette/tmp/starlette-1.10.0/starlette" \
+    --external-root "anyio:io.github.kotlinmania.anyio=$root/../kmpy-anyio/tmp/anyio-4.16.0/src/anyio" \
+    --external-root "pydantic:io.github.kotlinmania.pydantic=$root/../kmpy-pydantic/tmp/pydantic-2.14.4/pydantic" \
+    --external-root "typing_extensions:io.github.kotlinmania.typingextensions=$root/../kmpy-typing-extensions/tmp/typing_extensions-4.16.0/src" \
+    --external-root "typing_inspection:io.github.kotlinmania.typinginspection=$root/../kmpy-typing-inspection/tmp/typing_inspection-0.4.5/src/typing_inspection" \
+    --external-root "annotated_doc:io.github.kotlinmania.annotateddoc=$root/../kmpy-annotated-doc/tmp/annotated_doc-0.0.7/src/annotated_doc" \
     --external-root "opentelemetry:io.github.kotlinmania.opentelemetryapi=$root/../kmpy-opentelemetry-api/tmp/opentelemetry_api-1.46.1/src/opentelemetry" \
     --output-root "$scratch" \
     --provenance-prefix "$provenance_prefix" \
